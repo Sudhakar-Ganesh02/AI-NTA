@@ -1,0 +1,1 @@
+src_ip,dst_ip,protocol,packets_per_flow,bytes_per_flow,avg_packet_size,flow_duration,anomaly
